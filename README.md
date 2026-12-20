@@ -7,7 +7,10 @@
 웹 요청 문자열을 문자 2-gram 0/1 벡터로 바꿔 numpy MLP로 `LEGAL` / `SQL` / `XSS` / `SHELL`을 분류했습니다. test 공격 재현율은 **0.8503**, 오탐률은 **0.51%** 입니다. 다만 하이퍼파라미터를 이 test로 골랐기 때문에 독립된 평가 값은 아닙니다 (5장).
 
 - 데모 UI: [`최종제출/request_tester.html`](최종제출/request_tester.html). 요청 문자열을 넣으면 바로 판별하고, 학습된 가중치와 사전이 파일 안에 들어 있습니다.
-- 시연 영상, 스크린샷: 남기지 않았습니다.
+- 시연 영상은 남기지 않았습니다.
+
+<p align="center"><img src="docs/ui_screenshot.png" width="85%" alt="request_tester 화면"></p>
+<p align="center">정상 파라미터 사이에 SQL 인젝션 값을 넣은 요청: 값마다 나눠 판단하고, 가장 의심스러운 값으로 SQL 판정. 2026-12-20, 최종 버전 UI를 헤드리스 Chrome으로 열어 촬영</p>
 
 ## 2. 무엇을 만들었나
 
